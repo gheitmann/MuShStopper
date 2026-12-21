@@ -1,0 +1,13 @@
+{
+  "name": "MuSh-Stopper",
+  "id": "d2e3b0b9-7a1e-4e77-bb54-2b9b4c7d8a10",
+  "version": [1, 0, 0, 999],
+  "author": "frixy; clean-room MediaPortal 1.39 rebuild by gheitmann",
+  "homepage": "https://github.com/gheitmann/MuShStopper",
+  "forum_page": "https://forum.team-mediaportal.com/",
+  "description": "Stops configured external processes when MediaPortal exits",
+  "release_date": "2026-12-21T00:00:00",
+  "files": [
+    {"local": "bin/Release/MuShStopper.dll", "dest": "%Plugins%\\process\\MuShStopper.dll"}
+  ]
+}
