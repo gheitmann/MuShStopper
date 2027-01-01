@@ -1,5 +1,13 @@
 # MuSh-Stopper 1.0.0.999 for MediaPortal 1.39
 
+## Original project
+
+- Original repository: https://www.team-mediaportal.com/extensions/plugins/system-utilities/utilities/mush-stopper
+- Original author(s): Fripsy
+- Licence: Freeware (per the original extension listing).
+- This repository is an unofficial MediaPortal 1.39 port maintained by the
+  Mediaportal-Plugin-Team. All credit for the original work remains with its authors.
+
 Clean-room 1.39 rebuild of MuSh-Stopper (author frixy, version 1.0.0.1): stops external applications launched by MultiShortcut when MediaPortal exits.
 
 ## Status
